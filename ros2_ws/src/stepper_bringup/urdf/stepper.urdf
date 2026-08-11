@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<robot name="stepper">
+  <link name="base_link"/>
+  <link name="shaft_link"/>
+
+  <joint name="stepper_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="shaft_link"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <ros2_control name="StepperSystem" type="system">
+    <hardware>
+      <plugin>stepper_hardware/StepperSystem</plugin>
+      <param name="listen_port">8899</param>
+    </hardware>
+    <joint name="stepper_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+  </ros2_control>
+</robot>

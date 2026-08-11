@@ -1,0 +1,14 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50  # Hz — matches the firmware's 50 ms state stream
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    position_controller:
+      type: position_controllers/JointGroupPositionController
+
+position_controller:
+  ros__parameters:
+    joints:
+      - stepper_joint

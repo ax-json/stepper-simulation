@@ -1,0 +1,9 @@
+# Wokwi for VS Code — https://docs.wokwi.com/vscode/project-config
+[wokwi]
+version = 1
+firmware = ".pio/build/esp32dev/firmware.bin"
+elf = ".pio/build/esp32dev/firmware.elf"
+# Serial console also reachable at rfc2217://localhost:4000 while the sim runs
+# (fallback if the built-in serial monitor won't take keyboard input):
+#   pio device monitor --port rfc2217://localhost:4000 --baud 115200
+rfc2217ServerPort = 4000

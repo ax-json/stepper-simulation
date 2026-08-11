@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>hand_gesture_control</name>
+  <version>0.1.0</version>
+  <description>Palm open/closed detection (MediaPipe) driving the stepper position controller</description>
+  <maintainer email="abhishek.jain203@gmail.com">Aksh</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <!-- Also needs: pip install mediapipe (pulls opencv) — see PLAN.md §2 -->
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

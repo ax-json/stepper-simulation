@@ -1,0 +1,9 @@
+<library path="stepper_hardware">
+  <class name="stepper_hardware/StepperSystem"
+         type="stepper_hardware::StepperSystem"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      One stepper joint reached over WiFi/UDP (Wokwi ESP32 firmware or real hardware).
+    </description>
+  </class>
+</library>
